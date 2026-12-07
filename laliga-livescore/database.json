@@ -1,0 +1,3971 @@
+{
+    "meta": {
+        "competition": "La Liga EA Sports (Primera Division)",
+        "season": "2026/2027",
+        "updatedAt": "2026-12-07T13:55:56+00:00",
+        "timezone": "Asia/Jakarta (WIB)",
+        "sourceNote": "Data hasil dan jadwal musim 2026/2027"
+    },
+    "adminAuth": {
+        "username": "admin",
+        "password": "laliga2026",
+        "displayName": "Admin La Liga"
+    },
+    "teams": [
+        {
+            "id": 1,
+            "name": "FC Barcelona",
+            "shortName": "Barcelona",
+            "tla": "BAR",
+            "color": "#A50044",
+            "stadium": "Spotify Camp Nou",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0JBUiI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX0JBUikiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjMDA0ZDk4Ii8+IDxyZWN0IHg9IjE0IiB5PSIzNCIgd2lkdGg9IjciIGhlaWdodD0iMzAiIGZpbGw9IiNhNTAwNDQiLz4gPHJlY3QgeD0iMjgiIHk9IjM0IiB3aWR0aD0iOCIgaGVpZ2h0PSIzMCIgZmlsbD0iI2E1MDA0NCIvPiA8cmVjdCB4PSI0MyIgeT0iMzQiIHdpZHRoPSI3IiBoZWlnaHQ9IjMwIiBmaWxsPSIjYTUwMDQ0Ii8+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjEiIGZpbGw9IiNmZmZmZmYiLz4gPHJlY3QgeD0iMTYiIHk9IjEwIiB3aWR0aD0iNSIgaGVpZ2h0PSIyMSIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSI2IiB5PSIxOCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjUiIGZpbGw9IiNkYzI2MjYiLz4gPHJlY3QgeD0iMzIiIHk9IjEwIiB3aWR0aD0iMjYiIGhlaWdodD0iMjEiIGZpbGw9IiNmYWNjMTUiLz4gPHJlY3QgeD0iMzYiIHk9IjEwIiB3aWR0aD0iNCIgaGVpZ2h0PSIyMSIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSI0IiBoZWlnaHQ9IjIxIiBmaWxsPSIjZGMyNjI2Ii8+IDxyZWN0IHg9IjUyIiB5PSIxMCIgd2lkdGg9IjQiIGhlaWdodD0iMjEiIGZpbGw9IiNkYzI2MjYiLz4gPHJlY3QgeD0iNiIgeT0iMzAiIHdpZHRoPSI1MiIgaGVpZ2h0PSI2IiBmaWxsPSIjZmFjYzE1Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPkJBUjwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Joan García"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Wojciech Szczęsny"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Dominik Livaković"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "João Cancelo"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Alejandro Balde"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Pau Cubarsí"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Xavi Espart"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Andreas Christensen"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Gerard Martín"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Jules Koundé"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Eric García"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 4,
+                        "name": "Brian Fariñas"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Gavi"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Fermín López"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Pedri"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Rodri"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Dani Olmo"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Frenkie de Jong"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Marc Bernal"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Gabriel Jesus"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Lamine Yamal"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Raphinha"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Karim Adeyemi"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Anthony Gordon"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Roony Bardghji"
+                    },
+                    {
+                        "number": 27,
+                        "name": "Jesse Bisiwu"
+                    },
+                    {
+                        "number": 29,
+                        "name": "Hamza Abdelkarim"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 2,
+            "name": "Real Madrid CF",
+            "shortName": "Real Madrid",
+            "tla": "RMA",
+            "color": "#F59E0B",
+            "stadium": "Santiago Bernabeu",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1JNQSI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMjQiLz48L2NsaXBQYXRoPjwvZGVmcz4gPHBhdGggZD0iTTIxIDExIEwyNCA0IEwyOSA4IEwzMiAzIEwzNSA4IEw0MCA0IEw0MyAxMSBaIiBmaWxsPSIjZmFjYzE1IiBzdHJva2U9IiM5MjQwMGUiIHN0cm9rZS13aWR0aD0iMSIvPiA8ZyBjbGlwLXBhdGg9InVybCgjY19STUEpIj4gPHJlY3QgeD0iNiIgeT0iMTAiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1NCIgZmlsbD0iI2ZmZmZmZiIvPiA8cG9seWdvbiBwb2ludHM9IjQsNTIgNTIsOCA2MiwxNiAxNCw2MCIgZmlsbD0iIzFkNGVkOCIvPiA8L2c+IDxjaXJjbGUgY3g9IjMyIiBjeT0iMzQiIHI9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmNTllMGIiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPlJNQTwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Thibaut Courtois"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Andriy Lunin"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Raúl Asencio"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Éder Militão"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Dean Huijsen"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Trent Alexander-Arnold"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Ibrahima Konaté"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Marc Cucurella"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Álvaro Carreras"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Antonio Rüdiger"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Ferland Mendy"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Denzel Dumfries"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 5,
+                        "name": "Jude Bellingham"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Eduardo Camavinga"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Federico Valverde"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Aurélien Tchouaméni"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Arda Güler"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Bernardo Silva"
+                    },
+                    {
+                        "number": 27,
+                        "name": "Thiago"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Vinícius Jr."
+                    },
+                    {
+                        "number": 9,
+                        "name": "Endrick"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Kylian Mbappé"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Rodrygo"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Carlos Espí"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Brahim Díaz"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Yan Diomande"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 3,
+            "name": "Atletico de Madrid",
+            "shortName": "Atletico",
+            "tla": "ATM",
+            "color": "#DC2626",
+            "stadium": "Riyadh Air Metropolitano",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0FUTSI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX0FUTSkiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmZmZmZmIi8+IDxyZWN0IHg9IjEyIiB5PSIxMCIgd2lkdGg9IjgiIGhlaWdodD0iNTQiIGZpbGw9IiNkNzE5MjAiLz4gPHJlY3QgeD0iMjgiIHk9IjEwIiB3aWR0aD0iOCIgaGVpZ2h0PSI1NCIgZmlsbD0iI2Q3MTkyMCIvPiA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSI4IiBoZWlnaHQ9IjU0IiBmaWxsPSIjZDcxOTIwIi8+IDxwb2x5Z29uIHBvaW50cz0iOCwxMiAzOCwxMiA4LDM4IiBmaWxsPSIjMWUzYThhIi8+IDxjaXJjbGUgY3g9IjE2IiBjeT0iMTgiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPiA8Y2lyY2xlIGN4PSIyMiIgY3k9IjE4IiByPSIxLjUiIGZpbGw9IiNmZmYiLz4gPGNpcmNsZSBjeD0iMjgiIGN5PSIxOCIgcj0iMS41IiBmaWxsPSIjZmZmIi8+IDxjaXJjbGUgY3g9IjE1IiBjeT0iMjQiIHI9IjEuNSIgZmlsbD0iI2ZmZiIvPiA8Y2lyY2xlIGN4PSIyMSIgY3k9IjI0IiByPSIxLjUiIGZpbGw9IiNmZmYiLz4gPC9nPiA8cGF0aCBkPSJNMTAgMTQgSDU0IFYzNCBDNTQgNDggNDMgNTYgMzIgNjAgQzIxIDU2IDEwIDQ4IDEwIDM0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFlM2E4YSIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+QVRNPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Juan Musso"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Jan Oblak"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 14,
+                        "name": "Marcos Llorente"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Dávid Hancko"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Marc Pubill"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Cristian Romero"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Alejandro Grimaldo"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Robin Le Normand"
+                    },
+                    {
+                        "number": 27,
+                        "name": "Domínguez"
+                    },
+                    {
+                        "number": 30,
+                        "name": "Daniel Martínez"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 3,
+                        "name": "Obed Vargas"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Mendoza"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Johnny Cardoso"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Koke"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Lee Kang-In"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Pablo Barrios"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Alejandro Baena"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Giuliano Simeone"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Morten Hjulmand"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Alexander Sørloth"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Ademola Lookman"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Jonathan David"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Ortiz"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Julián Álvarez"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "name": "Real Betis Balompie",
+            "shortName": "Real Betis",
+            "tla": "BET",
+            "color": "#16A34A",
+            "stadium": "Benito Villamarin",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0JFVCI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxwYXRoIGQ9Ik0yMSAxMSBMMjQgNCBMMjkgOCBMMzIgMyBMMzUgOCBMNDAgNCBMNDMgMTEgWiIgZmlsbD0iI2ZhY2MxNSIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjEiLz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfQkVUKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIGZpbGw9IiNmZmZmZmYiLz4gPHJlY3QgeD0iMTMiIHk9IjEwIiB3aWR0aD0iNyIgaGVpZ2h0PSI1NCIgZmlsbD0iIzE1ODAzZCIvPiA8cmVjdCB4PSIyOCIgeT0iMTAiIHdpZHRoPSI4IiBoZWlnaHQ9IjU0IiBmaWxsPSIjMTU4MDNkIi8+IDxyZWN0IHg9IjQ0IiB5PSIxMCIgd2lkdGg9IjciIGhlaWdodD0iNTQiIGZpbGw9IiMxNTgwM2QiLz4gPC9nPiA8cGF0aCBkPSJNMTAgMTQgSDU0IFYzNCBDNTQgNDggNDMgNTYgMzIgNjAgQzIxIDU2IDEwIDQ4IDEwIDM0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhY2MxNSIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+QkVUPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Álvaro Vallés"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Diego Conde"
+                    },
+                    {
+                        "number": 40,
+                        "name": "De Pablo"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Héctor Bellerín"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Diego Llorente"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Natan"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Marc Bartra"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Fran García"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Ortiz"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Valentín Gómez"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Junior Firpo"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Facundo Bernal"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Antony"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Pablo Fornals"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Abde Ezzalzouli"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Álvaro Fidalgo"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Rodrigo Riquelme"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Nelson Deossa"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Giovani Lo Celso"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Marc Roca"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Isco"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Dani Ceballos"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Cucho Hernández"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Iker Losada"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Troy Parrott"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Aitor Ruibal"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "name": "Real Sociedad",
+            "shortName": "Real Sociedad",
+            "tla": "RSO",
+            "color": "#2563EB",
+            "stadium": "Reale Arena",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1JTTyI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMjQiLz48L2NsaXBQYXRoPjwvZGVmcz4gPHBhdGggZD0iTTIxIDExIEwyNCA0IEwyOSA4IEwzMiAzIEwzNSA4IEw0MCA0IEw0MyAxMSBaIiBmaWxsPSIjZmFjYzE1IiBzdHJva2U9IiM5MjQwMGUiIHN0cm9rZS13aWR0aD0iMSIvPiA8ZyBjbGlwLXBhdGg9InVybCgjY19SU08pIj4gPHJlY3QgeD0iNiIgeT0iMTAiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1NCIgZmlsbD0iI2ZmZmZmZiIvPiA8cmVjdCB4PSIxMyIgeT0iMTAiIHdpZHRoPSI3IiBoZWlnaHQ9IjU0IiBmaWxsPSIjMWQ0ZWQ4Ii8+IDxyZWN0IHg9IjI4IiB5PSIxMCIgd2lkdGg9IjgiIGhlaWdodD0iNTQiIGZpbGw9IiMxZDRlZDgiLz4gPHJlY3QgeD0iNDQiIHk9IjEwIiB3aWR0aD0iNyIgaGVpZ2h0PSI1NCIgZmlsbD0iIzFkNGVkOCIvPiA8L2c+IDxjaXJjbGUgY3g9IjMyIiBjeT0iMzQiIHI9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPlJTTzwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Álex Remiro"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Unai Marrero"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Jon Aramburu"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Aihen Muñoz"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Igor Zubeldia"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Jon Martín"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Pablo Marín"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Jon Pacheco"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Sergio Gómez"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Mamadou Sarr"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Álvaro Odriozola"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Héctor Fort"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 4,
+                        "name": "Jon Gorrotxategi"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Ander Barrenetxea"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Beñat Turrientes"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Gonçalo Guedes"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Takefusa Kubo"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Carlos Soler"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Yangel Herrera"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Luka Sučić"
+                    },
+                    {
+                        "number": 30,
+                        "name": "Dani Diaz"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Orri Óskarsson"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Mikel Oyarzabal"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Job Ochieng"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Arsen Zakharyan"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "name": "Sevilla FC",
+            "shortName": "Sevilla",
+            "tla": "SEV",
+            "color": "#EF4444",
+            "stadium": "Ramon Sanchez-Pizjuan",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1NFViI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX1NFVikiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmZmZmZmIi8+IDxyZWN0IHg9IjEzIiB5PSIxMCIgd2lkdGg9IjciIGhlaWdodD0iNTQiIGZpbGw9IiNkYzI2MjYiLz4gPHJlY3QgeD0iMjgiIHk9IjEwIiB3aWR0aD0iOCIgaGVpZ2h0PSI1NCIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSI3IiBoZWlnaHQ9IjU0IiBmaWxsPSIjZGMyNjI2Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPlNFVjwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Odysseas Vlachodimos"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Fran González"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Juan Iglesias"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Julio Díaz"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Kike Salas"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Andrés Castrín"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Arouna Sangante"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Fábio Cardoso"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Gabriel Suazo"
+                    },
+                    {
+                        "number": 22,
+                        "name": "José Ángel Carmona"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Marcão"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Lucien Agoumé"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Giorgi Kochorashvili"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Ruben Vargas"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Manu Bueno"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Jon Guridi"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Youssouf Fofana"
+                    },
+                    {
+                        "number": 27,
+                        "name": "Nico Guillén"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Alfonso González"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Robbie Ure"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Gerard Peque"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Isaac Romero"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Lucas Stassin"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Félix Correia"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Chidera Ejuke"
+                    },
+                    {
+                        "number": 30,
+                        "name": "Miguel Ángel Sierra"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 7,
+            "name": "Racing Santander",
+            "shortName": "Racing",
+            "tla": "RAC",
+            "color": "#15803D",
+            "stadium": "El Sardinero",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1JBQyI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMjQiLz48L2NsaXBQYXRoPjwvZGVmcz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfUkFDKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIGZpbGw9IiNmZmZmZmYiLz4gPHBvbHlnb24gcG9pbnRzPSI0LDUyIDUyLDggNjIsMTYgMTQsNjAiIGZpbGw9IiMxNTgwM2QiLz4gPC9nPiA8Y2lyY2xlIGN4PSIzMiIgY3k9IjM0IiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTZhMzRhIiBzdHJva2Utd2lkdGg9IjMiLz4gPHJlY3QgeD0iMTUiIHk9IjM4IiB3aWR0aD0iMzQiIGhlaWdodD0iMTQiIHJ4PSI0IiBmaWxsPSJyZ2JhKDE1LDIzLDQyLDAuODIpIi8+IDx0ZXh0IHg9IjMyIiB5PSI0OC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjZmZmZmZmIj5SQUM8L3RleHQ+IDwvc3ZnPg==",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Eriksson"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Julen Agirrezabala"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Álvaro Mantilla"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Aarón Martín"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Manu Hernando"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Pablo Ramón"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Íñigo Sainz-Maza"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Facundo González"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Jorge Salinas"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Jeanuël Belocian"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 8,
+                        "name": "André Almeida"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Andrés Martín"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Maguette Gueye"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Matteo Prati"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Sergio Canales"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Yassir Zabiri"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Iván Martín"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Giorgi Guliashvili"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Juan Carlos Arana"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Íñigo Vicente"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Asier Villalibre"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Pablo García"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 8,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH",
+            "color": "#B91C1C",
+            "stadium": "San Mames",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0FUSCI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX0FUSCkiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmZmZmZmIi8+IDxyZWN0IHg9IjEzIiB5PSIxMCIgd2lkdGg9IjciIGhlaWdodD0iNTQiIGZpbGw9IiNkYzI2MjYiLz4gPHJlY3QgeD0iMjgiIHk9IjEwIiB3aWR0aD0iOCIgaGVpZ2h0PSI1NCIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSI3IiBoZWlnaHQ9IjU0IiBmaWxsPSIjZGMyNjI2Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiMxMTE4MjciIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPkFUSDwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Unai Simón"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Álex Padilla"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 3,
+                        "name": "Dani Vivian"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Aitor Paredes"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Yeray Álvarez"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Jesús Areso"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Aymeric Laporte"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Hugo Rincón"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Yuri Berchiche"
+                    },
+                    {
+                        "number": 31,
+                        "name": "Johaneko Louis-Jean"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Beñat Prados"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Oihan Sancet"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Iñigo Ruiz de Galarreta"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Mikel Jauregizar"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Alejandro Rego"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Beñat Gerenabarrena"
+                    },
+                    {
+                        "number": 28,
+                        "name": "Peio Canales"
+                    },
+                    {
+                        "number": 44,
+                        "name": "Selton Sánchez"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Álex Berenguer"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Iñaki Williams"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Nico Williams"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Gorka Guruzeta"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Maroan Sannadi"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Nico Serrano"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Robert Navarro"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Álvaro Djaló"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 9,
+            "name": "Deportivo Alaves",
+            "shortName": "Alaves",
+            "tla": "ALA",
+            "color": "#1D4ED8",
+            "stadium": "Mendizorrotza",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0FMQSI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMjQiLz48L2NsaXBQYXRoPjwvZGVmcz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfQUxBKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTQiIGZpbGw9IiMxZDRlZDgiLz4gPHJlY3QgeD0iMzIiIHk9IjEwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTQiIGZpbGw9IiNmZmZmZmYiLz4gPC9nPiA8Y2lyY2xlIGN4PSIzMiIgY3k9IjM0IiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utd2lkdGg9IjMiLz4gPHJlY3QgeD0iMTUiIHk9IjM4IiB3aWR0aD0iMzQiIGhlaWdodD0iMTQiIHJ4PSI0IiBmaWxsPSJyZ2JhKDE1LDIzLDQyLDAuODIpIi8+IDx0ZXh0IHg9IjMyIiB5PSI0OC41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iSW50ZXIsQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjZmZmZmZmIj5BTEE8L3RleHQ+IDwvc3ZnPg==",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Antonio Sivera"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Adrián Rodríguez"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Nicolás Valentini"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Youssef Enríquez"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Facundo Garcés"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Hugo Novoa"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Nahuel Tenaglia"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Jonny Otto"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 4,
+                        "name": "Denis Suárez"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Ander Guevara"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Antonio Blanco"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Carles Aleñá"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Ville Koski"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Mikel Rodríguez"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Pablo Ibáñez"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Carlos Benavídez"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Selu Diallo"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Ángel Hidalgo"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Mariano Díaz"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Toni Martínez"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Lucas Boyé"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Abde Rebbach"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Miguel Rodríguez"
+                    },
+                    {
+                        "number": 28,
+                        "name": "Lander Pinillos"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 10,
+            "name": "Villarreal CF",
+            "shortName": "Villarreal",
+            "tla": "VIL",
+            "color": "#EAB308",
+            "stadium": "Estadio de la Ceramica",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1ZJTCI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX1ZJTCkiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmFjYzE1Ii8+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iMTQiIGZpbGw9IiNmYWNjMTUiLz4gPHJlY3QgeD0iMTQiIHk9IjEwIiB3aWR0aD0iNiIgaGVpZ2h0PSIxNCIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSIyOSIgeT0iMTAiIHdpZHRoPSI2IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZGMyNjI2Ii8+IDxyZWN0IHg9IjQ0IiB5PSIxMCIgd2lkdGg9IjYiIGhlaWdodD0iMTQiIGZpbGw9IiNkYzI2MjYiLz4gPHJlY3QgeD0iNiIgeT0iMjQiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1IiBmaWxsPSIjMWQ0ZWQ4Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTQwYWYiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPlZJTDwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Luiz Júnior"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Péter Gulácsi"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Logan Costa"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Alex Freeman"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Pau Navarro"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Juan Foyth"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Santiago Mouriño"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Carlos Romero"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Sergi Cardona"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 5,
+                        "name": "Alassane Diatta"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Alberto Moleiro"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Renato Veiga"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Santi Comesaña"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Carlos Macià"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Tajon Buchanan"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Pape Gueye"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Nathan-Dylan Saliba"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Gerard Moreno"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Georges Mikautadze"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Ilias Akhomach"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Nicolas Pépé"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Tani Oluwaseyi"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Ayoze Pérez"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 11,
+            "name": "RCD Espanyol",
+            "shortName": "Espanyol",
+            "tla": "ESP",
+            "color": "#0284C7",
+            "stadium": "RCDE Stadium",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0VTUCI+PGVsbGlwc2UgY3g9IjMyIiBjeT0iMzUiIHJ4PSIyMCIgcnk9IjI0Ii8+PC9jbGlwUGF0aD48L2RlZnM+IDxwYXRoIGQ9Ik0yMSAxMSBMMjQgNCBMMjkgOCBMMzIgMyBMMzUgOCBMNDAgNCBMNDMgMTEgWiIgZmlsbD0iI2ZhY2MxNSIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjEiLz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfRVNQKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIGZpbGw9IiNmZmZmZmYiLz4gPHJlY3QgeD0iMTMiIHk9IjEwIiB3aWR0aD0iNyIgaGVpZ2h0PSI1NCIgZmlsbD0iIzAyODRjNyIvPiA8cmVjdCB4PSIyOCIgeT0iMTAiIHdpZHRoPSI4IiBoZWlnaHQ9IjU0IiBmaWxsPSIjMDI4NGM3Ii8+IDxyZWN0IHg9IjQ0IiB5PSIxMCIgd2lkdGg9IjciIGhlaWdodD0iNTQiIGZpbGw9IiMwMjg0YzciLz4gPC9nPiA8ZWxsaXBzZSBjeD0iMzIiIGN5PSIzNSIgcng9IjIwIiByeT0iMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+RVNQPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Ángel Fortuño"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Marko Dmitrović"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Andoni Gorosabel"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Quilindschy Hartman"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Clemens Riedel"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Leandro Cabrera"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Unai Núñez"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Vanja Drkušić"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Omar El Hilali"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 4,
+                        "name": "Urko González"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Edu Expósito"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Pol Lozano"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Gabriel Moscardo"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Roger Hinojo"
+                    },
+                    {
+                        "number": 26,
+                        "name": "Rafael Bauzà"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Javi Puado"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Roberto Fernández"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Pere Milla"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Bryan Zaragoza"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Jofre Carreras"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Marcos Fernández"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Kike García"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Álex Calatrava"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Tyrhys Dolan"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 12,
+            "name": "Deportivo A Coruna",
+            "shortName": "Deportivo",
+            "tla": "COR",
+            "color": "#1E40AF",
+            "stadium": "Riazor",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0NPUiI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMjQiLz48L2NsaXBQYXRoPjwvZGVmcz4gPHBhdGggZD0iTTIxIDExIEwyNCA0IEwyOSA4IEwzMiAzIEwzNSA4IEw0MCA0IEw0MyAxMSBaIiBmaWxsPSIjZmFjYzE1IiBzdHJva2U9IiM5MjQwMGUiIHN0cm9rZS13aWR0aD0iMSIvPiA8ZyBjbGlwLXBhdGg9InVybCgjY19DT1IpIj4gPHJlY3QgeD0iNiIgeT0iMTAiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1NCIgZmlsbD0iI2ZmZmZmZiIvPiA8cG9seWdvbiBwb2ludHM9IjQsNTIgNTIsOCA2MiwxNiAxNCw2MCIgZmlsbD0iIzFlNDBhZiIvPiA8L2c+IDxjaXJjbGUgY3g9IjMyIiBjeT0iMzQiIHI9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPkNPUjwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Germán Parreño"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Leo Román"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Eric Fernández"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Alti"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Arnau Comas"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Lucas Noubi"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Dani Barcia"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Giacomo Quagliata"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Miguel Loureiro"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Ximo Navarro"
+                    },
+                    {
+                        "number": 24,
+                        "name": "José María Giménez"
+                    },
+                    {
+                        "number": 26,
+                        "name": "Angeliño"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Marc Casadó"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Diego Villares"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Rodríguez"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Lorenzo Amatucci"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Mario Soriano"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Jonathan Jensen"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Zakaria Eddahchouri"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Yeremay Peke"
+                    },
+                    {
+                        "number": 11,
+                        "name": "David Mella"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Pierre-Emerick Aubameyang"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Juan Cruz"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Adama Traoré"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 13,
+            "name": "CA Osasuna",
+            "shortName": "Osasuna",
+            "tla": "OSA",
+            "color": "#991B1B",
+            "stadium": "El Sadar",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX09TQSI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxwYXRoIGQ9Ik0yMSAxMSBMMjQgNCBMMjkgOCBMMzIgMyBMMzUgOCBMNDAgNCBMNDMgMTEgWiIgZmlsbD0iI2ZhY2MxNSIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjEiLz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfT1NBKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTQiIGZpbGw9IiNiOTFjMWMiLz4gPHJlY3QgeD0iMzIiIHk9IjEwIiB3aWR0aD0iMjYiIGhlaWdodD0iNTQiIGZpbGw9IiMxZTNhOGEiLz4gPC9nPiA8cGF0aCBkPSJNMTAgMTQgSDU0IFYzNCBDNTQgNDggNDMgNTYgMzIgNjAgQzIxIDU2IDEwIDQ4IDEwIDM0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhY2MxNSIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+T1NBPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Sergio Herrera"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Aitor Fernández"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Rafa Fernández"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 5,
+                        "name": "Jorge Herrando"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Diego Rico"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Valentin Rosier"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Flavien Boyomo"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Alejandro Catena"
+                    },
+                    {
+                        "number": 35,
+                        "name": "Unai Santos"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Lucas Torró"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Jon Moncayola"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Iker Muñoz"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Aimar Oroz"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Moi Gómez"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Romain Del Castillo"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Abel Bretones"
+                    },
+                    {
+                        "number": 29,
+                        "name": "Asier Osambela"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Raúl García"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Kike Barja"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Rubén García"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Ante Budimir"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Raúl Moro"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Jonathan Dubasin"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 14,
+            "name": "RC Celta de Vigo",
+            "shortName": "Celta Vigo",
+            "tla": "CEL",
+            "color": "#38BDF8",
+            "stadium": "Abanca-Balaidos",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0NFTCI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxwYXRoIGQ9Ik0yMSAxMSBMMjQgNCBMMjkgOCBMMzIgMyBMMzUgOCBMNDAgNCBMNDMgMTEgWiIgZmlsbD0iI2ZhY2MxNSIgc3Ryb2tlPSIjOTI0MDBlIiBzdHJva2Utd2lkdGg9IjEiLz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfQ0VMKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIGZpbGw9IiM3ZGQzZmMiLz4gPHJlY3QgeD0iMjkiIHk9IjE0IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MiIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSIxOCIgeT0iMjQiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2IiBmaWxsPSIjZGMyNjI2Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPkNFTDwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Altay Bayındır"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Ionuț Radu"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Iván Villar"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Carl Starfelt"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Marcos Alonso"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Abdoulaye Faye"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Sergio Carreira"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Álvaro Núñez"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Javi Rueda"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Javi Rodríguez"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Sebastián Cáceres"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Javi Galán"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Ilaix Moriba"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Miguel Román"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Aleix Febas"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Yoel Lago"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Williot Swedberg"
+                    },
+                    {
+                        "number": 28,
+                        "name": "Andrés Antañón"
+                    },
+                    {
+                        "number": 30,
+                        "name": "Hugo Burcio"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Borja Iglesias"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Ferran Jutglà"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Iago Aspas"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Pablo Durán"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Hugo González"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Hugo Álvarez"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Couhaib Driouech"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 15,
+            "name": "Levante UD",
+            "shortName": "Levante",
+            "tla": "LEV",
+            "color": "#7C3AED",
+            "stadium": "Ciutat de Valencia",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0xFViI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX0xFVikiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjMWUzYThhIi8+IDxyZWN0IHg9IjEzIiB5PSIxMCIgd2lkdGg9IjciIGhlaWdodD0iNTQiIGZpbGw9IiM5ZjEyMzkiLz4gPHJlY3QgeD0iMjgiIHk9IjEwIiB3aWR0aD0iOCIgaGVpZ2h0PSI1NCIgZmlsbD0iIzlmMTIzOSIvPiA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSI3IiBoZWlnaHQ9IjU0IiBmaWxsPSIjOWYxMjM5Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPkxFVjwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Pablo Cuñat"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Mathew Ryan"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Aïssa Mandi"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Ifeanyi Ndukwe"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Adrián de la Fuente"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Jorge Cabello"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Axel Tape"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Víctor García"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Oriol Rey"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Jeremy Toljan"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Manu Sánchez"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 5,
+                        "name": "Hugo Sotelo"
+                    },
+                    {
+                        "number": 6,
+                        "name": "José Requena"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Jon Olasagasti"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Enzo Bardeli"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Etta Eyong"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Brugué"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Iván Romero"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Petar Ratkov"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Yanis Musuayi"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Thiago Cruz Fernández"
+                    },
+                    {
+                        "number": 27,
+                        "name": "Paco Cortés"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 16,
+            "name": "Rayo Vallecano",
+            "shortName": "Rayo Vallecano",
+            "tla": "RAY",
+            "color": "#E11D48",
+            "stadium": "Estadio de Vallecas",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1JBWSI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX1JBWSkiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmZmZmZmIi8+IDxwb2x5Z29uIHBvaW50cz0iNDgsMTQgMjYsMzQgMzUsMzQgMTYsNTYgMzgsMzcgMjksMzciIGZpbGw9IiNkYzI2MjYiLz4gPC9nPiA8cGF0aCBkPSJNMTAgMTQgSDU0IFYzNCBDNTQgNDggNDMgNTYgMzIgNjAgQzIxIDU2IDEwIDQ4IDEwIDM0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2RjMjYyNiIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+UkFZPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Dani Cárdenas"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Augusto Batalla"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Emil Audero"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Andrei Rațiu"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Marash Kumbulla"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Luiz Felipe"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Mujaid Sadick"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Adrià Pedrosa"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Iván Balliu"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Fernández"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Florian Lejeune"
+                    },
+                    {
+                        "number": 33,
+                        "name": "Vertrouwd"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 4,
+                        "name": "Pedro Díaz"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Pathé Ciss"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Unai López"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Randy Nteka"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Álvaro García"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Óscar Valentín"
+                    },
+                    {
+                        "number": 36,
+                        "name": "Bouare"
+                    },
+                    {
+                        "number": 37,
+                        "name": "Belid"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Isi Palazón"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Alemão"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Sergio Camello"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Giorgi Tsitaishvili"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Jorge de Frutos"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Fran Pérez"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 17,
+            "name": "Valencia CF",
+            "shortName": "Valencia",
+            "tla": "VAL",
+            "color": "#F97316",
+            "stadium": "Mestalla",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX1ZBTCI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX1ZBTCkiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmFjYzE1Ii8+IDxyZWN0IHg9IjE0IiB5PSIyNCIgd2lkdGg9IjYiIGhlaWdodD0iNDAiIGZpbGw9IiNkYzI2MjYiLz4gPHJlY3QgeD0iMjkiIHk9IjI0IiB3aWR0aD0iNiIgaGVpZ2h0PSI0MCIgZmlsbD0iI2RjMjYyNiIvPiA8cmVjdCB4PSI0NCIgeT0iMjQiIHdpZHRoPSI2IiBoZWlnaHQ9IjQwIiBmaWxsPSIjZGMyNjI2Ii8+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iMTYiIGZpbGw9IiMwZjE3MmEiLz4gPHBhdGggZD0iTTE4IDE5IFEyNSAxMiAzMiAxNyBRMzkgMTIgNDYgMTkgUTQxIDE4IDM3IDIxIEwzMiAxOCBMMjcgMjEgUTIzIDE4IDE4IDE5IFoiIGZpbGw9IiNmOTczMTYiLz4gPC9nPiA8cGF0aCBkPSJNMTAgMTQgSDU0IFYzNCBDNTQgNDggNDMgNTYgMzIgNjAgQzIxIDU2IDEwIDQ4IDEwIDM0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y5NzMxNiIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+VkFMPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Stole Dimitrievski"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Cristian Rivero"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Van Oevelen"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 3,
+                        "name": "José Arias"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Mouctar Diakhaby"
+                    },
+                    {
+                        "number": 5,
+                        "name": "César Tárrega"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Justin de Haas"
+                    },
+                    {
+                        "number": 14,
+                        "name": "José Gayà"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Dimitri Foulquier"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Jesús Vázquez"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Pablo Maffeo"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 2,
+                        "name": "Guido Rodríguez"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Javi Guerra"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Harvey Elliott"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Aliou Dieng"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Pepelu"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Filip Ugrinic"
+                    },
+                    {
+                        "number": 27,
+                        "name": "David Otorbi"
+                    },
+                    {
+                        "number": 33,
+                        "name": "Mayol"
+                    },
+                    {
+                        "number": 39,
+                        "name": "Sato"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 6,
+                        "name": "Umar Sadiq"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Arnaut Danjuma"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Hugo Duro"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Luis Rioja"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Diego López"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Dani Raba"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 18,
+            "name": "Getafe CF",
+            "shortName": "Getafe",
+            "tla": "GET",
+            "color": "#0369A1",
+            "stadium": "Coliseum",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0dFVCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMjQiLz48L2NsaXBQYXRoPjwvZGVmcz4gPGcgY2xpcC1wYXRoPSJ1cmwoI2NfR0VUKSI+IDxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iNTIiIGhlaWdodD0iNTQiIGZpbGw9IiMwMzY5YTEiLz4gPHJlY3QgeD0iNiIgeT0iMjgiIHdpZHRoPSI1MiIgaGVpZ2h0PSIxNCIgZmlsbD0iI2RjMjYyNiIvPiA8L2c+IDxjaXJjbGUgY3g9IjMyIiBjeT0iMzQiIHI9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPkdFVDwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Jiří Letáček"
+                    },
+                    {
+                        "number": 13,
+                        "name": "David Soria"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Djené"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Davinchi"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Saba Sazonov"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Abdel Abqar"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Dani Carvajal"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Sebastián Boselli"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Kiko Femenía"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Johan Mojica"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Zaid Romero"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 6,
+                        "name": "Mario Martín"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Nemanja Gudelj"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Ramón Terrats"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Francho Serrano"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Christantus Uche"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Orel Mangala"
+                    },
+                    {
+                        "number": 28,
+                        "name": "Alberto Risco"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 7,
+                        "name": "Juanmi Jiménez"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Borja Mayoral"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Martín Satriano"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Enes Ünal"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Iván Azón"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Andrés García"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 19,
+            "name": "Elche CF",
+            "shortName": "Elche",
+            "tla": "ELC",
+            "color": "#059669",
+            "stadium": "Martinez Valero",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX0VMQyI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX0VMQykiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmZmZmZmIi8+IDxyZWN0IHg9IjYiIHk9IjI4IiB3aWR0aD0iNTIiIGhlaWdodD0iMTQiIGZpbGw9IiMwNTk2NjkiLz4gPC9nPiA8cGF0aCBkPSJNMTAgMTQgSDU0IFYzNCBDNTQgNDggNDMgNTYgMzIgNjAgQzIxIDU2IDEwIDQ4IDEwIDM0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZhY2MxNSIgc3Ryb2tlLXdpZHRoPSIzIi8+IDxyZWN0IHg9IjE1IiB5PSIzOCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0icmdiYSgxNSwyMyw0MiwwLjgyKSIvPiA8dGV4dCB4PSIzMiIgeT0iNDguNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkludGVyLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iI2ZmZmZmZiI+RUxDPC90ZXh0PiA8L3N2Zz4=",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Matías Dituro"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Alejandro Iturbe"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 2,
+                        "name": "Buba Sangaré"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Roy Revivo"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Bambo Diaby"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Pedro Bigas"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Kevin Lomónaco"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Rubén Sánchez"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Víctor Chust"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 5,
+                        "name": "Federico Redondo"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Yago Santiago"
+                    },
+                    {
+                        "number": 8,
+                        "name": "Marc Aguado"
+                    },
+                    {
+                        "number": 10,
+                        "name": "Facundo Buonanotte"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Gonzalo Villar"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Martim Neto"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Josan"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Thomas Lemar"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Grady Diangana"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Ezequiel Ponce"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Germán Valera"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Fernando Niño"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Tete Morente"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Lucas Cepeda"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Abiel Osorio"
+                    },
+                    {
+                        "number": 32,
+                        "name": "Adam Boayar"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 20,
+            "name": "Malaga CF",
+            "shortName": "Malaga",
+            "tla": "MAL",
+            "color": "#0EA5E9",
+            "stadium": "La Rosaleda",
+            "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4gPGRlZnM+PGNsaXBQYXRoIGlkPSJjX01BTCI+PHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIi8+PC9jbGlwUGF0aD48L2RlZnM+IDxnIGNsaXAtcGF0aD0idXJsKCNjX01BTCkiPiA8cmVjdCB4PSI2IiB5PSIxMCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjU0IiBmaWxsPSIjZmZmZmZmIi8+IDxyZWN0IHg9IjEzIiB5PSIxMCIgd2lkdGg9IjciIGhlaWdodD0iNTQiIGZpbGw9IiMwZWE1ZTkiLz4gPHJlY3QgeD0iMjgiIHk9IjEwIiB3aWR0aD0iOCIgaGVpZ2h0PSI1NCIgZmlsbD0iIzBlYTVlOSIvPiA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSI3IiBoZWlnaHQ9IjU0IiBmaWxsPSIjMGVhNWU5Ii8+IDwvZz4gPHBhdGggZD0iTTEwIDE0IEg1NCBWMzQgQzU0IDQ4IDQzIDU2IDMyIDYwIEMyMSA1NiAxMCA0OCAxMCAzNCBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMyIvPiA8cmVjdCB4PSIxNSIgeT0iMzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNCIgcng9IjQiIGZpbGw9InJnYmEoMTUsMjMsNDIsMC44MikiLz4gPHRleHQgeD0iMzIiIHk9IjQ4LjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJJbnRlcixBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNmZmZmZmYiPk1BTDwvdGV4dD4gPC9zdmc+",
+            "squad": {
+                "goalkeepers": [
+                    {
+                        "number": 1,
+                        "name": "Alfonso Herrero"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Carlos López"
+                    },
+                    {
+                        "number": 30,
+                        "name": "Céspedes"
+                    }
+                ],
+                "defenders": [
+                    {
+                        "number": 3,
+                        "name": "Carlos Puga"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Einar Galilea"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Fernando Calero"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Diego Murillo"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Merino"
+                    },
+                    {
+                        "number": 31,
+                        "name": "Rafita"
+                    },
+                    {
+                        "number": 36,
+                        "name": "Recio"
+                    }
+                ],
+                "midfielders": [
+                    {
+                        "number": 2,
+                        "name": "Jens-Lys Cajuste"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Ramón Enríquez"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Haitam Abaida"
+                    },
+                    {
+                        "number": 10,
+                        "name": "David Larrubia"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Dani Lorenzo"
+                    },
+                    {
+                        "number": 35,
+                        "name": "Aarón Ochoa"
+                    },
+                    {
+                        "number": 37,
+                        "name": "Rodríguez"
+                    }
+                ],
+                "forwards": [
+                    {
+                        "number": 9,
+                        "name": "Chupe"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Joaquín Muñoz"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Adrián Niño"
+                    },
+                    {
+                        "number": 24,
+                        "name": "Julen Lobete"
+                    }
+                ]
+            }
+        }
+    ],
+    "favoriteTeamIds": [
+        1
+    ],
+    "baseStandings": [
+        {
+            "teamId": 1,
+            "played": 12,
+            "won": 11,
+            "drawn": 0,
+            "lost": 1,
+            "gf": 48,
+            "ga": 13,
+            "points": 33
+        },
+        {
+            "teamId": 2,
+            "played": 12,
+            "won": 10,
+            "drawn": 0,
+            "lost": 2,
+            "gf": 31,
+            "ga": 10,
+            "points": 30
+        },
+        {
+            "teamId": 3,
+            "played": 12,
+            "won": 9,
+            "drawn": 1,
+            "lost": 2,
+            "gf": 23,
+            "ga": 10,
+            "points": 28
+        },
+        {
+            "teamId": 4,
+            "played": 12,
+            "won": 8,
+            "drawn": 2,
+            "lost": 2,
+            "gf": 20,
+            "ga": 15,
+            "points": 26
+        },
+        {
+            "teamId": 5,
+            "played": 12,
+            "won": 7,
+            "drawn": 1,
+            "lost": 4,
+            "gf": 21,
+            "ga": 20,
+            "points": 22
+        },
+        {
+            "teamId": 6,
+            "played": 12,
+            "won": 5,
+            "drawn": 3,
+            "lost": 4,
+            "gf": 17,
+            "ga": 19,
+            "points": 18
+        },
+        {
+            "teamId": 7,
+            "played": 12,
+            "won": 4,
+            "drawn": 2,
+            "lost": 6,
+            "gf": 17,
+            "ga": 30,
+            "points": 14
+        },
+        {
+            "teamId": 8,
+            "played": 11,
+            "won": 4,
+            "drawn": 4,
+            "lost": 3,
+            "gf": 15,
+            "ga": 11,
+            "points": 16
+        },
+        {
+            "teamId": 9,
+            "played": 12,
+            "won": 3,
+            "drawn": 4,
+            "lost": 5,
+            "gf": 15,
+            "ga": 17,
+            "points": 13
+        },
+        {
+            "teamId": 10,
+            "played": 12,
+            "won": 4,
+            "drawn": 3,
+            "lost": 5,
+            "gf": 17,
+            "ga": 15,
+            "points": 15
+        },
+        {
+            "teamId": 11,
+            "played": 12,
+            "won": 3,
+            "drawn": 3,
+            "lost": 6,
+            "gf": 13,
+            "ga": 14,
+            "points": 12
+        },
+        {
+            "teamId": 12,
+            "played": 12,
+            "won": 3,
+            "drawn": 6,
+            "lost": 3,
+            "gf": 15,
+            "ga": 14,
+            "points": 15
+        },
+        {
+            "teamId": 13,
+            "played": 12,
+            "won": 3,
+            "drawn": 3,
+            "lost": 6,
+            "gf": 12,
+            "ga": 23,
+            "points": 12
+        },
+        {
+            "teamId": 14,
+            "played": 12,
+            "won": 2,
+            "drawn": 7,
+            "lost": 3,
+            "gf": 10,
+            "ga": 10,
+            "points": 13
+        },
+        {
+            "teamId": 15,
+            "played": 12,
+            "won": 2,
+            "drawn": 5,
+            "lost": 5,
+            "gf": 16,
+            "ga": 21,
+            "points": 11
+        },
+        {
+            "teamId": 16,
+            "played": 11,
+            "won": 3,
+            "drawn": 3,
+            "lost": 5,
+            "gf": 15,
+            "ga": 21,
+            "points": 12
+        },
+        {
+            "teamId": 17,
+            "played": 12,
+            "won": 2,
+            "drawn": 3,
+            "lost": 7,
+            "gf": 8,
+            "ga": 20,
+            "points": 9
+        },
+        {
+            "teamId": 18,
+            "played": 12,
+            "won": 3,
+            "drawn": 3,
+            "lost": 6,
+            "gf": 8,
+            "ga": 18,
+            "points": 12
+        },
+        {
+            "teamId": 19,
+            "played": 12,
+            "won": 2,
+            "drawn": 4,
+            "lost": 6,
+            "gf": 14,
+            "ga": 20,
+            "points": 10
+        },
+        {
+            "teamId": 20,
+            "played": 12,
+            "won": 0,
+            "drawn": 5,
+            "lost": 7,
+            "gf": 9,
+            "ga": 23,
+            "points": 5
+        }
+    ],
+    "matches": [
+        {
+            "id": 101,
+            "matchday": 13,
+            "date": "2026-11-20",
+            "timeWib": "03:00",
+            "homeTeamId": 8,
+            "awayTeamId": 11,
+            "homeScore": 0,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "San Mames",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 11,
+                    "minute": 66,
+                    "type": "GOAL",
+                    "player": "Roberto Fernández"
+                }
+            ]
+        },
+        {
+            "id": 102,
+            "matchday": 13,
+            "date": "2026-11-21",
+            "timeWib": "20:00",
+            "homeTeamId": 9,
+            "awayTeamId": 12,
+            "homeScore": 3,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Mendizorrotza",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 9,
+                    "minute": 2,
+                    "type": "GOAL",
+                    "player": "Ángel Hidalgo"
+                },
+                {
+                    "teamId": 9,
+                    "minute": 41,
+                    "type": "OWN_GOAL",
+                    "player": "Nahuel Tenaglia"
+                },
+                {
+                    "teamId": 9,
+                    "minute": 62,
+                    "type": "GOAL",
+                    "player": "Lucas Boyé"
+                },
+                {
+                    "teamId": 9,
+                    "minute": 90,
+                    "type": "GOAL",
+                    "player": "Denis Suárez"
+                }
+            ]
+        },
+        {
+            "id": 103,
+            "matchday": 13,
+            "date": "2026-11-21",
+            "timeWib": "22:15",
+            "homeTeamId": 16,
+            "awayTeamId": 17,
+            "homeScore": 0,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Estadio de Vallecas",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 17,
+                    "minute": 41,
+                    "type": "GOAL",
+                    "player": "José Copete"
+                }
+            ]
+        },
+        {
+            "id": 104,
+            "matchday": 13,
+            "date": "2026-11-21",
+            "timeWib": "23:30",
+            "homeTeamId": 6,
+            "awayTeamId": 4,
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Ramon Sanchez-Pizjuan",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 4,
+                    "minute": 50,
+                    "type": "GOAL",
+                    "player": "Antony"
+                },
+                {
+                    "teamId": 6,
+                    "minute": 91,
+                    "type": "GOAL",
+                    "player": "Kike Salas"
+                }
+            ]
+        },
+        {
+            "id": 105,
+            "matchday": 13,
+            "date": "2026-11-21",
+            "timeWib": "03:00",
+            "homeTeamId": 2,
+            "awayTeamId": 14,
+            "homeScore": 2,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Santiago Bernabeu",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 14,
+                    "minute": 6,
+                    "type": "GOAL",
+                    "player": "Pablo Durán"
+                },
+                {
+                    "teamId": 2,
+                    "minute": 60,
+                    "type": "GOAL",
+                    "player": "Jude Bellingham"
+                },
+                {
+                    "teamId": 2,
+                    "minute": 85,
+                    "type": "GOAL",
+                    "player": "Carlos Espí"
+                }
+            ]
+        },
+        {
+            "id": 106,
+            "matchday": 13,
+            "date": "2026-11-22",
+            "timeWib": "20:00",
+            "homeTeamId": 1,
+            "awayTeamId": 10,
+            "homeScore": 3,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Spotify Camp Nou",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 10,
+                    "minute": 5,
+                    "type": "GOAL",
+                    "player": "Tajon Buchanan"
+                },
+                {
+                    "teamId": 10,
+                    "minute": 7,
+                    "type": "GOAL",
+                    "player": "Tani Oluwaseyi"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 57,
+                    "type": "GOAL",
+                    "player": "Gerard Martín"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 61,
+                    "type": "GOAL",
+                    "player": "Fermín López"
+                },
+                {
+                    "teamId": 10,
+                    "minute": 67,
+                    "type": "OWN_GOAL",
+                    "player": "Pau Navarro"
+                }
+            ]
+        },
+        {
+            "id": 107,
+            "matchday": 13,
+            "date": "2026-11-22",
+            "timeWib": "22:15",
+            "homeTeamId": 7,
+            "awayTeamId": 5,
+            "homeScore": 3,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "El Sardinero",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 7,
+                    "minute": 6,
+                    "type": "GOAL",
+                    "player": "Yassir Zabiri"
+                },
+                {
+                    "teamId": 7,
+                    "minute": 8,
+                    "type": "GOAL",
+                    "player": "Yassir Zabiri"
+                },
+                {
+                    "teamId": 5,
+                    "minute": 45,
+                    "type": "GOAL",
+                    "player": "Mikel Oyarzabal"
+                },
+                {
+                    "teamId": 5,
+                    "minute": 60,
+                    "type": "GOAL",
+                    "player": "Gonçalo Guedes"
+                },
+                {
+                    "teamId": 7,
+                    "minute": 68,
+                    "type": "PENALTY",
+                    "player": "Sergio Canales"
+                }
+            ]
+        },
+        {
+            "id": 108,
+            "matchday": 13,
+            "date": "2026-11-22",
+            "timeWib": "00:30",
+            "homeTeamId": 13,
+            "awayTeamId": 20,
+            "homeScore": 1,
+            "awayScore": 0,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "El Sadar",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 13,
+                    "minute": 20,
+                    "type": "GOAL",
+                    "player": "Ante Budimir"
+                }
+            ]
+        },
+        {
+            "id": 109,
+            "matchday": 13,
+            "date": "2026-11-22",
+            "timeWib": "03:00",
+            "homeTeamId": 18,
+            "awayTeamId": 3,
+            "homeScore": 0,
+            "awayScore": 3,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Coliseum",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 3,
+                    "minute": 10,
+                    "type": "GOAL",
+                    "player": "Alejandro Baena"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 30,
+                    "type": "GOAL",
+                    "player": "Johnny Cardoso"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 92,
+                    "type": "PENALTY",
+                    "player": "Alejandro Grimaldo"
+                }
+            ]
+        },
+        {
+            "id": 110,
+            "matchday": 13,
+            "date": "2026-11-23",
+            "timeWib": "03:00",
+            "homeTeamId": 15,
+            "awayTeamId": 19,
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Ciutat de Valencia",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 19,
+                    "minute": 62,
+                    "type": "GOAL",
+                    "player": "Roy Revivo"
+                },
+                {
+                    "teamId": 15,
+                    "minute": 88,
+                    "type": "GOAL",
+                    "player": "Dani Requena"
+                }
+            ]
+        },
+        {
+            "id": 201,
+            "matchday": 14,
+            "date": "2026-11-28",
+            "timeWib": "03:00",
+            "homeTeamId": 15,
+            "awayTeamId": 7,
+            "homeScore": 1,
+            "awayScore": 3,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Ciutat de Valencia",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 15,
+                    "minute": 42,
+                    "type": "GOAL",
+                    "player": "Iván Romero"
+                },
+                {
+                    "teamId": 7,
+                    "minute": 66,
+                    "type": "GOAL",
+                    "player": "Pablo García"
+                },
+                {
+                    "teamId": 7,
+                    "minute": 81,
+                    "type": "GOAL",
+                    "player": "Yassir Zabiri"
+                },
+                {
+                    "teamId": 7,
+                    "minute": 95,
+                    "type": "GOAL",
+                    "player": "Pablo García"
+                }
+            ]
+        },
+        {
+            "id": 202,
+            "matchday": 14,
+            "date": "2026-11-28",
+            "timeWib": "20:00",
+            "homeTeamId": 4,
+            "awayTeamId": 16,
+            "homeScore": 0,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Benito Villamarin",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 16,
+                    "minute": 72,
+                    "type": "GOAL",
+                    "player": "Jorge de Frutos"
+                }
+            ]
+        },
+        {
+            "id": 203,
+            "matchday": 14,
+            "date": "2026-11-28",
+            "timeWib": "22:15",
+            "homeTeamId": 20,
+            "awayTeamId": 8,
+            "homeScore": 3,
+            "awayScore": 4,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "La Rosaleda",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 8,
+                    "minute": 27,
+                    "type": "GOAL",
+                    "player": "Oihan Sancet"
+                },
+                {
+                    "teamId": 8,
+                    "minute": 34,
+                    "type": "GOAL",
+                    "player": "Álex Berenguer"
+                },
+                {
+                    "teamId": 20,
+                    "minute": 36,
+                    "type": "GOAL",
+                    "player": "Jens-Lys Cajuste"
+                },
+                {
+                    "teamId": 8,
+                    "minute": 38,
+                    "type": "GOAL",
+                    "player": "Nico Williams"
+                },
+                {
+                    "teamId": 8,
+                    "minute": 44,
+                    "type": "GOAL",
+                    "player": "Hugo Rincón"
+                },
+                {
+                    "teamId": 20,
+                    "minute": 49,
+                    "type": "GOAL",
+                    "player": "Adrián Niño"
+                },
+                {
+                    "teamId": 20,
+                    "minute": 82,
+                    "type": "GOAL",
+                    "player": "Adrián Niño"
+                }
+            ]
+        },
+        {
+            "id": 204,
+            "matchday": 14,
+            "date": "2026-11-29",
+            "timeWib": "00:30",
+            "homeTeamId": 19,
+            "awayTeamId": 3,
+            "homeScore": 2,
+            "awayScore": 3,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Martinez Valero",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 3,
+                    "minute": 5,
+                    "type": "GOAL",
+                    "player": "Alejandro Grimaldo"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 7,
+                    "type": "GOAL",
+                    "player": "Lee Kang-In"
+                },
+                {
+                    "teamId": 19,
+                    "minute": 26,
+                    "type": "GOAL",
+                    "player": "Martim Neto"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 41,
+                    "type": "GOAL",
+                    "player": "Julián Álvarez"
+                },
+                {
+                    "teamId": 19,
+                    "minute": 48,
+                    "type": "GOAL",
+                    "player": "Buba Sangaré"
+                }
+            ]
+        },
+        {
+            "id": 205,
+            "matchday": 14,
+            "date": "2026-11-29",
+            "timeWib": "03:00",
+            "homeTeamId": 2,
+            "awayTeamId": 9,
+            "homeScore": 1,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Santiago Bernabeu",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 9,
+                    "minute": 22,
+                    "type": "GOAL",
+                    "player": "Toni Martínez"
+                },
+                {
+                    "teamId": 9,
+                    "minute": 61,
+                    "type": "GOAL",
+                    "player": "Ángel Hidalgo"
+                },
+                {
+                    "teamId": 2,
+                    "minute": 69,
+                    "type": "GOAL",
+                    "player": "Kylian Mbappé"
+                },
+                {
+                    "teamId": 2,
+                    "minute": 88,
+                    "type": "RED_CARD",
+                    "player": "Jude Bellingham"
+                }
+            ]
+        },
+        {
+            "id": 206,
+            "matchday": 14,
+            "date": "2026-11-29",
+            "timeWib": "20:00",
+            "homeTeamId": 17,
+            "awayTeamId": 13,
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Mestalla",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 13,
+                    "minute": 63,
+                    "type": "GOAL",
+                    "player": "Raúl García"
+                },
+                {
+                    "teamId": 17,
+                    "minute": 74,
+                    "type": "GOAL",
+                    "player": "Hugo Duro"
+                }
+            ]
+        },
+        {
+            "id": 207,
+            "matchday": 14,
+            "date": "2026-11-29",
+            "timeWib": "22:15",
+            "homeTeamId": 12,
+            "awayTeamId": 1,
+            "homeScore": 1,
+            "awayScore": 5,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Riazor",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 1,
+                    "minute": 2,
+                    "type": "GOAL",
+                    "player": "Lamine Yamal"
+                },
+                {
+                    "teamId": 12,
+                    "minute": 9,
+                    "type": "GOAL",
+                    "player": "Pierre-Emerick Aubameyang"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 20,
+                    "type": "GOAL",
+                    "player": "Dani Olmo"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 50,
+                    "type": "GOAL",
+                    "player": "Raphinha"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 83,
+                    "type": "GOAL",
+                    "player": "Raphinha"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 91,
+                    "type": "GOAL",
+                    "player": "Raphinha"
+                }
+            ]
+        },
+        {
+            "id": 208,
+            "matchday": 14,
+            "date": "2026-11-30",
+            "timeWib": "00:30",
+            "homeTeamId": 14,
+            "awayTeamId": 10,
+            "homeScore": 1,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Abanca-Balaidos",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 10,
+                    "minute": 3,
+                    "type": "GOAL",
+                    "player": "Georges Mikautadze"
+                },
+                {
+                    "teamId": 14,
+                    "minute": 30,
+                    "type": "GOAL",
+                    "player": "Ferran Jutglà"
+                },
+                {
+                    "teamId": 10,
+                    "minute": 54,
+                    "type": "GOAL",
+                    "player": "Georges Mikautadze"
+                }
+            ]
+        },
+        {
+            "id": 209,
+            "matchday": 14,
+            "date": "2026-11-30",
+            "timeWib": "03:00",
+            "homeTeamId": 5,
+            "awayTeamId": 6,
+            "homeScore": 2,
+            "awayScore": 4,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Reale Arena",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 6,
+                    "minute": 2,
+                    "type": "GOAL",
+                    "player": "Félix Correia"
+                },
+                {
+                    "teamId": 6,
+                    "minute": 37,
+                    "type": "GOAL",
+                    "player": "Ruben Vargas"
+                },
+                {
+                    "teamId": 5,
+                    "minute": 49,
+                    "type": "GOAL",
+                    "player": "Luka Sučić"
+                },
+                {
+                    "teamId": 6,
+                    "minute": 84,
+                    "type": "GOAL",
+                    "player": "Youssouf Fofana"
+                },
+                {
+                    "teamId": 5,
+                    "minute": 90,
+                    "type": "GOAL",
+                    "player": "Dani Diaz"
+                },
+                {
+                    "teamId": 6,
+                    "minute": 96,
+                    "type": "GOAL",
+                    "player": "Isaac Romero"
+                }
+            ]
+        },
+        {
+            "id": 210,
+            "matchday": 14,
+            "date": "2026-12-01",
+            "timeWib": "03:00",
+            "homeTeamId": 11,
+            "awayTeamId": 18,
+            "homeScore": 0,
+            "awayScore": 0,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "RCDE Stadium",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 301,
+            "matchday": 15,
+            "date": "2026-12-05",
+            "timeWib": "03:00",
+            "homeTeamId": 9,
+            "awayTeamId": 11,
+            "homeScore": 2,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Mendizorrotza",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 9,
+                    "minute": 11,
+                    "type": "GOAL",
+                    "player": "Lucas Boyé"
+                },
+                {
+                    "teamId": 11,
+                    "minute": 43,
+                    "type": "GOAL",
+                    "player": "Clemens Riedel"
+                },
+                {
+                    "teamId": 11,
+                    "minute": 76,
+                    "type": "GOAL",
+                    "player": "Roberto Fernández"
+                },
+                {
+                    "teamId": 11,
+                    "minute": 93,
+                    "type": "RED_CARD",
+                    "player": "Omar El Hilali"
+                },
+                {
+                    "teamId": 9,
+                    "minute": 95,
+                    "type": "GOAL",
+                    "player": "Toni Martínez"
+                }
+            ]
+        },
+        {
+            "id": 302,
+            "matchday": 15,
+            "date": "2026-12-05",
+            "timeWib": "20:00",
+            "homeTeamId": 7,
+            "awayTeamId": 12,
+            "homeScore": 1,
+            "awayScore": 2,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "El Sardinero",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 7,
+                    "minute": 26,
+                    "type": "GOAL",
+                    "player": "Sergio Canales"
+                },
+                {
+                    "teamId": 12,
+                    "minute": 38,
+                    "type": "GOAL",
+                    "player": "Giacomo Quagliata"
+                },
+                {
+                    "teamId": 12,
+                    "minute": 47,
+                    "type": "GOAL",
+                    "player": "Pierre-Emerick Aubameyang"
+                }
+            ]
+        },
+        {
+            "id": 303,
+            "matchday": 15,
+            "date": "2026-12-05",
+            "timeWib": "22:15",
+            "homeTeamId": 16,
+            "awayTeamId": 15,
+            "homeScore": 2,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Estadio de Vallecas",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 16,
+                    "minute": 24,
+                    "type": "GOAL",
+                    "player": "Jorge de Frutos"
+                },
+                {
+                    "teamId": 16,
+                    "minute": 57,
+                    "type": "GOAL",
+                    "player": "Álvaro García"
+                },
+                {
+                    "teamId": 15,
+                    "minute": 79,
+                    "type": "GOAL",
+                    "player": "Etta Eyong"
+                }
+            ]
+        },
+        {
+            "id": 304,
+            "matchday": 15,
+            "date": "2026-12-06",
+            "timeWib": "00:30",
+            "homeTeamId": 10,
+            "awayTeamId": 5,
+            "homeScore": 3,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Estadio de la Ceramica",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 10,
+                    "minute": 57,
+                    "type": "GOAL",
+                    "player": "Carlos Romero"
+                },
+                {
+                    "teamId": 10,
+                    "minute": 67,
+                    "type": "GOAL",
+                    "player": "Georges Mikautadze"
+                },
+                {
+                    "teamId": 5,
+                    "minute": 78,
+                    "type": "GOAL",
+                    "player": "Luka Sučić"
+                },
+                {
+                    "teamId": 10,
+                    "minute": 89,
+                    "type": "GOAL",
+                    "player": "Ayoze Pérez"
+                }
+            ]
+        },
+        {
+            "id": 305,
+            "matchday": 15,
+            "date": "2026-12-06",
+            "timeWib": "03:00",
+            "homeTeamId": 1,
+            "awayTeamId": 14,
+            "homeScore": 4,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Spotify Camp Nou",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 1,
+                    "minute": 42,
+                    "type": "GOAL",
+                    "player": "Gavi"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 57,
+                    "type": "GOAL",
+                    "player": "Anthony Gordon"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 68,
+                    "type": "GOAL",
+                    "player": "Raphinha"
+                },
+                {
+                    "teamId": 1,
+                    "minute": 81,
+                    "type": "GOAL",
+                    "player": "Raphinha"
+                },
+                {
+                    "teamId": 14,
+                    "minute": 89,
+                    "type": "GOAL",
+                    "player": "Williot Swedberg"
+                }
+            ]
+        },
+        {
+            "id": 306,
+            "matchday": 15,
+            "date": "2026-12-06",
+            "timeWib": "20:00",
+            "homeTeamId": 13,
+            "awayTeamId": 19,
+            "homeScore": 2,
+            "awayScore": 0,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "El Sadar",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 13,
+                    "minute": 4,
+                    "type": "GOAL",
+                    "player": "Aimar Oroz"
+                },
+                {
+                    "teamId": 13,
+                    "minute": 50,
+                    "type": "GOAL",
+                    "player": "Ante Budimir"
+                }
+            ]
+        },
+        {
+            "id": 307,
+            "matchday": 15,
+            "date": "2026-12-06",
+            "timeWib": "22:15",
+            "homeTeamId": 8,
+            "awayTeamId": 2,
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "San Mames",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 2,
+                    "minute": 33,
+                    "type": "RED_CARD",
+                    "player": "Aurélien Tchouaméni"
+                },
+                {
+                    "teamId": 8,
+                    "minute": 51,
+                    "type": "GOAL",
+                    "player": "Aymeric Laporte"
+                },
+                {
+                    "teamId": 2,
+                    "minute": 56,
+                    "type": "GOAL",
+                    "player": "Dean Huijsen"
+                }
+            ]
+        },
+        {
+            "id": 308,
+            "matchday": 15,
+            "date": "2026-12-07",
+            "timeWib": "00:30",
+            "homeTeamId": 18,
+            "awayTeamId": 17,
+            "homeScore": 0,
+            "awayScore": 3,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Coliseum",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 17,
+                    "minute": 65,
+                    "type": "GOAL",
+                    "player": "Pepelu"
+                },
+                {
+                    "teamId": 17,
+                    "minute": 68,
+                    "type": "GOAL",
+                    "player": "Arnaut Danjuma"
+                },
+                {
+                    "teamId": 17,
+                    "minute": 78,
+                    "type": "GOAL",
+                    "player": "Arnaut Danjuma"
+                },
+                {
+                    "teamId": 18,
+                    "minute": 92,
+                    "type": "RED_CARD",
+                    "player": "Sebastián Boselli"
+                }
+            ]
+        },
+        {
+            "id": 309,
+            "matchday": 15,
+            "date": "2026-12-07",
+            "timeWib": "03:00",
+            "homeTeamId": 3,
+            "awayTeamId": 4,
+            "homeScore": 5,
+            "awayScore": 6,
+            "status": "FINISHED",
+            "minute": null,
+            "venue": "Riyadh Air Metropolitano",
+            "countedInBase": false,
+            "events": [
+                {
+                    "teamId": 3,
+                    "minute": 6,
+                    "type": "GOAL",
+                    "player": "Marc Pubill"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 31,
+                    "type": "GOAL",
+                    "player": "Giuliano Simeone"
+                },
+                {
+                    "teamId": 4,
+                    "minute": 39,
+                    "type": "GOAL",
+                    "player": "Isco"
+                },
+                {
+                    "teamId": 4,
+                    "minute": 46,
+                    "type": "GOAL",
+                    "player": "Abde Ezzalzouli"
+                },
+                {
+                    "teamId": 4,
+                    "minute": 52,
+                    "type": "GOAL",
+                    "player": "Cucho Hernández"
+                },
+                {
+                    "teamId": 4,
+                    "minute": 55,
+                    "type": "GOAL",
+                    "player": "Nelson Deossa"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 64,
+                    "type": "GOAL",
+                    "player": "Alejandro Baena"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 67,
+                    "type": "GOAL",
+                    "player": "Jonathan David"
+                },
+                {
+                    "teamId": 3,
+                    "minute": 81,
+                    "type": "GOAL",
+                    "player": "Alejandro Grimaldo"
+                },
+                {
+                    "teamId": 4,
+                    "minute": 86,
+                    "type": "GOAL",
+                    "player": "Troy Parrott"
+                },
+                {
+                    "teamId": 4,
+                    "minute": 100,
+                    "type": "GOAL",
+                    "player": "Abde Ezzalzouli"
+                }
+            ]
+        },
+        {
+            "id": 310,
+            "matchday": 15,
+            "date": "2026-12-08",
+            "timeWib": "03:00",
+            "homeTeamId": 6,
+            "awayTeamId": 20,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Ramon Sanchez-Pizjuan",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 401,
+            "matchday": 16,
+            "date": "2026-12-12",
+            "timeWib": "03:00",
+            "homeTeamId": 19,
+            "awayTeamId": 6,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Martinez Valero",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 402,
+            "matchday": 16,
+            "date": "2026-12-12",
+            "timeWib": "20:00",
+            "homeTeamId": 15,
+            "awayTeamId": 9,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Ciutat de Valencia",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 403,
+            "matchday": 16,
+            "date": "2026-12-12",
+            "timeWib": "22:15",
+            "homeTeamId": 10,
+            "awayTeamId": 16,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Estadio de la Ceramica",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 404,
+            "matchday": 16,
+            "date": "2026-12-13",
+            "timeWib": "00:30",
+            "homeTeamId": 20,
+            "awayTeamId": 1,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "La Rosaleda",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 405,
+            "matchday": 16,
+            "date": "2026-12-13",
+            "timeWib": "03:00",
+            "homeTeamId": 4,
+            "awayTeamId": 7,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Benito Villamarin",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 406,
+            "matchday": 16,
+            "date": "2026-12-13",
+            "timeWib": "20:00",
+            "homeTeamId": 3,
+            "awayTeamId": 17,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Riyadh Air Metropolitano",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 407,
+            "matchday": 16,
+            "date": "2026-12-13",
+            "timeWib": "22:15",
+            "homeTeamId": 12,
+            "awayTeamId": 8,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Riazor",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 408,
+            "matchday": 16,
+            "date": "2026-12-14",
+            "timeWib": "00:30",
+            "homeTeamId": 5,
+            "awayTeamId": 18,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Reale Arena",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 409,
+            "matchday": 16,
+            "date": "2026-12-14",
+            "timeWib": "03:00",
+            "homeTeamId": 2,
+            "awayTeamId": 13,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Santiago Bernabeu",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 410,
+            "matchday": 16,
+            "date": "2026-12-15",
+            "timeWib": "03:00",
+            "homeTeamId": 11,
+            "awayTeamId": 14,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "RCDE Stadium",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 501,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 8,
+            "awayTeamId": 4,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "San Mames",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 502,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 9,
+            "awayTeamId": 19,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Mendizorrotza",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 503,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 1,
+            "awayTeamId": 5,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Spotify Camp Nou",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 504,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 14,
+            "awayTeamId": 3,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Abanca-Balaidos",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 505,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 12,
+            "awayTeamId": 2,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Riazor",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 506,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 18,
+            "awayTeamId": 15,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Coliseum",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 507,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 13,
+            "awayTeamId": 10,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "El Sadar",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 508,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 16,
+            "awayTeamId": 20,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Estadio de Vallecas",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 509,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 6,
+            "awayTeamId": 7,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Ramon Sanchez-Pizjuan",
+            "countedInBase": false,
+            "events": []
+        },
+        {
+            "id": 510,
+            "matchday": 17,
+            "date": "2026-12-20",
+            "timeWib": "23:00",
+            "homeTeamId": 17,
+            "awayTeamId": 11,
+            "homeScore": null,
+            "awayScore": null,
+            "status": "SCHEDULED",
+            "minute": null,
+            "venue": "Mestalla",
+            "countedInBase": false,
+            "events": []
+        }
+    ]
+}

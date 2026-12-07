@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Liga Livescore</title>
+  <link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">LL</div>
+        <div>
+          <div class="brand-title">La Liga Livescore</div>
+          <div class="brand-sub">Liga Spanyol 2026/2027</div>
+        </div>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-tabs" aria-label="Navigasi utama">
+          <button type="button" class="nav-btn active" data-tab="livescore">Livescore</button>
+          <button type="button" class="nav-btn" data-tab="standings">Klasemen</button>
+          <button type="button" class="nav-btn" data-tab="squads">Skuad Tim</button>
+          <button type="button" class="nav-btn" data-tab="admin">Kelola Data</button>
+        </nav>
+        <button type="button" id="btn-tema" class="theme-pill" title="Ganti Mode Gelap/Terang (Tekan 'D')">Mode Terang (Tekan 'D')</button>
+        <button type="button" id="header-auth-btn" class="admin-pill">Login Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-livescore" class="view-section active">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">Sedang Live</div>
+          <div class="kpi-value kpi-live" id="kpi-live">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Jadwal Berikutnya</div>
+          <div class="kpi-value kpi-scheduled" id="kpi-scheduled">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Pertandingan Selesai</div>
+          <div class="kpi-value kpi-finished" id="kpi-finished">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Total Pertandingan</div>
+          <div class="kpi-value" id="kpi-total">0</div>
+        </div>
+      </div>
+
+      <div class="fav-bar">
+        <span class="fav-bar-title">★ Tim Favorit</span>
+        <div id="fav-chips" class="fav-chips"></div>
+        <select id="quick-fav-select" class="select" aria-label="Tambah tim favorit" style="min-width:190px;">
+          <option value="">+ Tambah Tim Favorit...</option>
+        </select>
+      </div>
+
+      <div class="toolbar">
+        <div class="pill-group">
+          <button type="button" class="pill active" data-status="all">Semua</button>
+          <button type="button" class="pill pill-fav" data-status="favorites">★ Favorit<span id="fav-pill-count"></span></button>
+          <button type="button" class="pill" data-status="live">Live</button>
+          <button type="button" class="pill" data-status="scheduled">Jadwal</button>
+          <button type="button" class="pill" data-status="finished">Selesai</button>
+        </div>
+        <select id="matchday-filter" class="select" aria-label="Filter pekan">
+          <option value="">Semua Pekan</option>
+        </select>
+        <input id="search-input" type="search" class="input search-input" placeholder="Cari klub (mis. Barcelona, Real Madrid)...">
+      </div>
+
+      <div id="matches-container"></div>
+    </section>
+
+    <section id="view-standings" class="view-section">
+      <div class="card-panel">
+        <div class="panel-header">
+          <div>
+            <div class="panel-title">Klasemen La Liga 2026/2027</div>
+            <div class="panel-sub">Klik ikon bintang (☆/★) untuk memfavoritkan klub.</div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="num">#</th>
+                <th>Klub</th>
+                <th class="num">M</th>
+                <th class="num">Mng</th>
+                <th class="num">S</th>
+                <th class="num">K</th>
+                <th class="num">GM</th>
+                <th class="num">GK</th>
+                <th class="num">SG</th>
+                <th class="num">Poin</th>
+              </tr>
+            </thead>
+            <tbody id="standings-body"></tbody>
+          </table>
+        </div>
+        <div class="legend">
+          <span class="legend-item"><span class="swatch" style="background:#38bdf8"></span> Liga Champions (1-4)</span>
+          <span class="legend-item"><span class="swatch" style="background:#f59e0b"></span> Liga Europa (5)</span>
+          <span class="legend-item"><span class="swatch" style="background:#10b981"></span> Conference League (6)</span>
+          <span class="legend-item"><span class="swatch" style="background:#f43f5e"></span> Degradasi (18-20)</span>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="view-squads" class="view-section">
+      <div style="margin-bottom:12px;">
+        <h2 style="font-size:17px;font-weight:800;">Daftar Pemain 20 Klub La Liga 2026/2027</h2>
+        <p style="font-size:12px;color:var(--muted);margin-top:2px;">Pilih klub untuk melihat daftar pemain yang dipisahkan berdasarkan Penjaga Gawang, Pertahanan, Gelandang, dan Penyerang.</p>
+      </div>
+
+      <div id="club-picker-grid" class="club-picker-grid"></div>
+
+      <div id="squad-hero" class="squad-hero"></div>
+
+      <div class="toolbar">
+        <div class="pill-group">
+          <button type="button" class="pill active" data-squad-pos="all">Semua Posisi</button>
+          <button type="button" class="pill" data-squad-pos="goalkeepers">Penjaga Gawang</button>
+          <button type="button" class="pill" data-squad-pos="defenders">Pertahanan</button>
+          <button type="button" class="pill" data-squad-pos="midfielders">Gelandang</button>
+          <button type="button" class="pill" data-squad-pos="forwards">Penyerang</button>
+        </div>
+        <input id="squad-search-input" type="search" class="input search-input" placeholder="Cari nama pemain atau nomor punggung...">
+      </div>
+
+      <div id="squad-sections"></div>
+    </section>
+
+    <section id="view-admin" class="view-section">
+      <div id="admin-login-gate" class="login-card">
+        <h2 style="font-size:18px;font-weight:800;">Login Admin</h2>
+        <p style="font-size:13px;color:var(--muted);margin-top:4px;">Masuk sebagai Admin untuk menambah, mengubah skor, atau menghapus jadwal pertandingan.</p>
+        <form id="admin-login-form" style="display:flex;flex-direction:column;gap:12px;">
+          <div class="form-group">
+            <label class="form-label" for="login-username">Username</label>
+            <input id="login-username" type="text" class="input" placeholder="admin" required autocomplete="username">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="login-password">Password</label>
+            <input id="login-password" type="password" class="input" placeholder="Masukkan password admin" required autocomplete="current-password">
+          </div>
+          <button type="submit" class="btn btn-primary" style="justify-content:center;">Masuk sebagai Admin</button>
+        </form>
+      </div>
+
+      <div id="admin-crud-panel" style="display:none;">
+        <div class="card-panel" style="margin-bottom:20px;">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title" id="form-title">Tambah Jadwal Pertandingan Baru</div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="form-cancel-btn" class="btn btn-secondary btn-sm" style="display:none;">Batal Edit</button>
+              <button type="button" id="panel-logout-btn" class="btn btn-danger btn-sm">Logout Admin</button>
+            </div>
+          </div>
+          <form id="match-form" class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="form-matchday">Pekan (1-38)</label>
+              <input id="form-matchday" type="number" min="1" max="38" required class="input" value="14">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-status">Status Pertandingan</label>
+              <select id="form-status" class="select" required>
+                <option value="SCHEDULED">Jadwal (Scheduled)</option>
+                <option value="IN_PLAY">Sedang Berlangsung (Live)</option>
+                <option value="PAUSED">Istirahat (HT)</option>
+                <option value="FINISHED">Selesai (FT)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-home-team">Tim Tuan Rumah</label>
+              <select id="form-home-team" class="select" required></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-away-team">Tim Tamu</label>
+              <select id="form-away-team" class="select" required></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-home-score">Skor Tuan Rumah (Kosongkan jika belum main)</label>
+              <input id="form-home-score" type="number" min="0" max="30" class="input" placeholder="0">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-away-score">Skor Tamu (Kosongkan jika belum main)</label>
+              <input id="form-away-score" type="number" min="0" max="30" class="input" placeholder="0">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-date">Tanggal Pertandingan</label>
+              <input id="form-date" type="date" required class="input" value="2026-11-28">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-time">Jam Kick-off (WIB)</label>
+              <input id="form-time" type="time" required class="input" value="20:00">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-minute">Menit Berjalan (Saat Live)</label>
+              <input id="form-minute" type="number" min="1" max="130" class="input" placeholder="Mis. 67">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-venue">Stadion (Opsional)</label>
+              <input id="form-venue" type="text" class="input" placeholder="Otomatis dari klub tuan rumah">
+            </div>
+            <div class="form-group full">
+              <button type="submit" id="form-submit-btn" class="btn btn-primary">Simpan ke Database</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card-panel">
+          <div class="panel-header">
+            <div class="panel-title">Daftar Jadwal Pertandingan di Database</div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pekan</th>
+                  <th>Pertandingan</th>
+                  <th class="num">Skor</th>
+                  <th class="num">Status</th>
+                  <th>Jadwal</th>
+                  <th style="text-align:right;">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="admin-matches-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    La Liga Livescore
+  </footer>
+
+  <!-- MODAL DETAIL PERTANDINGAN -->
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h2 id="detail-modal-title" style="font-size:16px;font-weight:800;">Detail Pertandingan</h2>
+          <div id="detail-meta" style="font-size:12px;color:var(--muted);margin-top:2px;"></div>
+        </div>
+        <button type="button" id="close-detail-btn" class="close-btn" aria-label="Tutup">&times;</button>
+      </div>
+
+      <div class="detail-scoreboard">
+        <div class="detail-team-box">
+          <div id="detail-home-logo"></div>
+          <div id="detail-home-name" style="font-weight:700;font-size:14px;"></div>
+          <button type="button" id="detail-home-fav" class="star-btn" title="Favoritkan Tim Tuan Rumah">☆</button>
+        </div>
+        <div>
+          <div id="detail-score" class="detail-score"></div>
+          <div id="detail-status" style="margin-top:4px;"></div>
+        </div>
+        <div class="detail-team-box">
+          <div id="detail-away-logo"></div>
+          <div id="detail-away-name" style="font-weight:700;font-size:14px;"></div>
+          <button type="button" id="detail-away-fav" class="star-btn" title="Favoritkan Tim Tamu">☆</button>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <h3 style="font-size:14px;font-weight:700;">Timeline Kejadian (Gol &amp; Kartu)</h3>
+        <button type="button" id="detail-edit-btn" class="btn btn-secondary btn-sm">Edit Skor</button>
+      </div>
+
+      <ul id="detail-events" class="event-list"></ul>
+
+      <div id="detail-admin-locked" class="locked-notice">
+        <span>Login sebagai Admin untuk mengedit skor atau mencatat kejadian gol/kartu.</span>
+        <button type="button" id="detail-login-btn" class="btn btn-primary btn-sm">Login Admin</button>
+      </div>
+
+      <form id="event-form" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;border-top:1px solid var(--border);padding-top:12px;">
+        <select id="event-team" class="select" required></select>
+        <select id="event-type" class="select" required>
+          <option value="GOAL">Gol</option>
+          <option value="PENALTY">Gol Penalti</option>
+          <option value="OWN_GOAL">Gol Bunuh Diri</option>
+          <option value="YELLOW_CARD">Kartu Kuning</option>
+          <option value="RED_CARD">Kartu Merah</option>
+        </select>
+        <input id="event-minute" type="number" min="1" max="130" class="input" placeholder="Menit (mis. 45)" required>
+        <select id="event-player" class="select" required><option value="">-- Pilih Pemain --</option></select>
+        <button type="submit" class="btn btn-primary btn-sm" style="grid-column:1/-1;justify-content:center;">+ Tambah Kejadian</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="delete-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title">
+    <div class="modal" style="max-width:400px;">
+      <h2 id="delete-modal-title" style="font-size:16px;font-weight:800;margin-bottom:8px;">Hapus Jadwal Pertandingan?</h2>
+      <p style="font-size:13px;color:var(--muted);margin-bottom:16px;">Data pertandingan ini akan dihapus dari database.</p>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" id="cancel-delete-btn" class="btn btn-secondary btn-sm">Batal</button>
+        <button type="button" id="confirm-delete-btn" class="btn btn-danger btn-sm">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
